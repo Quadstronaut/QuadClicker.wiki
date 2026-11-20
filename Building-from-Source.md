@@ -50,7 +50,7 @@ No .NET runtime is required to run the resulting `QuadClicker.exe`.
 
 ## macOS
 
-**Status: code-complete, unverified.** The Swift source is present but has never been compiled. These instructions are sourced from the project files; they have not been exercised.
+**Status: builds in CI, never run on a real Mac.** GitHub Actions compiles the app and runs its unit tests on a `macos-26` runner (`build-macos.yml`, unsigned). Nobody has launched it on a Mac yet, so the steps below are taken from the project files and the CI workflow.
 
 **Requirements:**
 - macOS 13 Ventura or later

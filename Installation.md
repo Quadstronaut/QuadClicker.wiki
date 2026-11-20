@@ -30,7 +30,7 @@ These manifests exist in the repo and are being submitted to the respective regi
 
 ## macOS (unreleased)
 
-**Status: code-complete, unverified.** The Swift source is written but has never been compiled or run — an Xcode-equipped Mac is required to build it. No signed or notarized artifact is available.
+**Status: builds in CI, never run on a real Mac.** The Swift source compiles and passes its unit tests on a GitHub macOS runner. To build it yourself you need a Mac with Xcode. No signed or notarized artifact is available.
 
 When a macOS release ships, it will require:
 

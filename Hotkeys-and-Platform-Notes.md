@@ -31,7 +31,7 @@
 
 The app calls `AXIsProcessTrusted()` before attempting to install monitors. If permission is not granted, the monitor is not registered and hotkeys are silently inactive.
 
-**Note:** macOS status is **unverified** — the app has never been compiled or run. These details are sourced directly from the Swift implementation (`Core/HotkeyManager.swift`).
+**Note:** the macOS app compiles and passes its unit tests in CI, but has never been run on a real Mac. These details are sourced directly from the Swift implementation (`Core/HotkeyManager.swift`).
 
 ---
 

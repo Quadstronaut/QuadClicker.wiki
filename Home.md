@@ -11,7 +11,7 @@ QuadClicker is three separate native apps — WPF/C# on Windows, SwiftUI/Swift o
 | Platform | Status |
 |---|---|
 | **Windows** | Shipped — v0.1.1 self-contained EXE, all features working |
-| **macOS** | Code-complete, **unverified** — never compiled or run; no binary released |
+| **macOS** | Code-complete; compiles and passes its unit tests in CI. **Never run on a real Mac**; no binary released |
 | **Linux** | Build verified on Ubuntu 24.04 (Qt 6.4.2, GCC 13.3); no package published yet |
 
 ---
